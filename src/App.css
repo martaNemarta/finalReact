@@ -1,0 +1,86 @@
+body{
+    background: url(food.jpg);
+    background-size: cover;
+    background-repeat:no-repeat ;
+}
+h1{
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  background-color: #dcedf7;
+  border-radius: 20px;
+  padding: 15px;
+}
+.button-add{
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  background-color: #77cf40;
+  padding: 20px;
+  border-radius:20px ;
+  border: none;
+  size: 17px;
+} 
+.button-delete{
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  background:none ;
+  border:0;
+}
+.App{
+    display: flex;
+    justify-content: space-around;
+}
+.whole-plan{
+    width: 70%;
+    height: 100vh;
+}
+.myInput{
+width: 100%;
+height: 20px;
+padding: 10px;
+border-radius: 20px;
+display: block;
+margin-top: 30px;
+}
+textarea{
+    display: block;
+    border: 1px solid #ddd ;
+    margin-top: 30px;
+    width: 100%;
+    height: 200px;
+    border-radius: 20px;
+      font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  padding: 10px;
+
+}
+.selected{
+  background-color: pink;
+}
+  .default{
+  background-color:#dcedf7 ;
+  
+}
+p{
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 20px;
+}
+.field{
+  color: black;
+    font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-size:14px ;
+}
